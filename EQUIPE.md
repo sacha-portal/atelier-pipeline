@@ -1,12 +1,12 @@
 # 👥 Équipe
 
-**Nom de l'équipe** : <nom de l'équipe>
+**Nom de l'équipe** : l'équipe toujours à l'heure
 
-**Dépôt** : https://github.com/<owner>/<repo>
+**Dépôt** : https://github.com/sacha-portal/atelier-pipeline
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
-| @LOGIN_API | API | <nom prénom> |
+| @Eennooo | API | Iritz Enora |
 | @LOGIN_WORKER | Worker | <nom prénom> |
 | @LOGIN_INFRA | Plateforme | <nom prénom> |
 | @LOGIN_OPS | CI & Ops | <nom prénom> |
