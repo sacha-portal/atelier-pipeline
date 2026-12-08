@@ -106,6 +106,8 @@ def process(body, s3, table):
         "processed_at": processed_at,
         **stats,
     }
+    if payload.get("submitted_at"):
+        item["submitted_at"] = payload["submitted_at"]
     table.put_item(Item=item)
     log.info("job %s traité avec succès (%s)", job_id, filename)
 
