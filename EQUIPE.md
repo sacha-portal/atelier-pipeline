@@ -9,7 +9,7 @@
 | @Eennooo | API | Iritz Enora |
 | @LOGIN_WORKER | Worker | <nom prénom> |
 | @LOGIN_INFRA | Plateforme | <nom prénom> |
-| @LOGIN_OPS | CI & Ops | <nom prénom> |
+| @sacha-portal | CI & Ops | Portal Sacha |
 
 <!--
 Règles :
