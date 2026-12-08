@@ -135,6 +135,8 @@ def handle(message, sqs, queue_url, s3, table):
                     Item={
                         "job_id": job_id,
                         "status": "FAILED",
+                        "filename": os.path.basename(payload.get("key", "")),
+                        "submitted_at": payload.get("submitted_at", ""),
                         "error": str(exc),
                         "processed_at": datetime.now(UTC).isoformat(),
                     }
