@@ -25,9 +25,9 @@ Les ressources sont créées par `infra/init/init-aws.sh` (rôle Plateforme), qu
 
 ```json
 {
-  "job_id": "3f1c2a9e-8b7d-4e21-9c0a-5d6e7f8a9b0c",
+  "job_id": "<A-COMPLETER-1>",
   "bucket": "uploads",
-  "key": "3f1c2a9e-8b7d-4e21-9c0a-5d6e7f8a9b0c/rapport.txt",
+  "key": "<A-COMPLETER-1>/rapport.txt",
   "submitted_at": "2026-12-08T10:15:00.123456+00:00"
 }
 ```
@@ -48,9 +48,6 @@ Les ressources sont créées par `infra/init/init-aws.sh` (rôle Plateforme), qu
 | `filename` | S | API puis Worker | nom du fichier (dernière partie de la clé S3) |
 | `submitted_at` | S | API | date du dépôt, ISO 8601 UTC |
 | `processed_at` | S | Worker | date du traitement, ISO 8601 UTC |
-| `lines` | N | Worker | nombre de lignes (`str.splitlines`) — si `DONE` |
-| `words` | N | Worker | nombre de mots (`str.split`) — si `DONE` |
-| `bytes` | N | Worker | taille en octets — si `DONE` |
 | `sha256` | S | Worker | empreinte SHA-256 hexadécimale du fichier — si `DONE` |
 | `error` | S | Worker | message d'erreur — si `FAILED` (contient « introuvable » si le fichier S3 est absent) |
 
