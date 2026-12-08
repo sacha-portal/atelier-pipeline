@@ -6,18 +6,18 @@
 /api/                    @Eennooo
 
 # Rôle 2 — Worker
-/worker/                 @LOGIN_WORKER
+/worker/                 @Niilyx
 
 # Rôle 3 — Plateforme
-/infra/                  @LOGIN_INFRA
-/compose.yml             @LOGIN_INFRA
-/stack.yml               @LOGIN_INFRA
+/infra/                  @Godfingers21
+/compose.yml             @Godfingers21
+/stack.yml               @Godfingers21
 
 # Rôle 4 — CI & Ops
 /.github/workflows/      @sacha-portal
 /observability/          @sacha-portal
 
 # Fichiers communs : toute l'équipe
-/docs/                   @Eennooo @LOGIN_WORKER @LOGIN_INFRA @sacha-portal
-/tests/                  @Eennooo @LOGIN_WORKER @LOGIN_INFRA @sacha-portal
-/RENDU.md                @Eennooo @LOGIN_WORKER @LOGIN_INFRA @sacha-portal
+/docs/                   @Eennooo @Niilyx @Godfingers21 @sacha-portal
+/tests/                  @Eennooo @Niilyx @Godfingers21 @sacha-portal
+/RENDU.md                @Eennooo @Niilyx @Godfingers21 @sacha-portal
