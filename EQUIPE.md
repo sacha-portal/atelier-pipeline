@@ -2,7 +2,7 @@
 
 **Nom de l'équipe** : l'équipe toujours à l'heure
 
-**Dépôt** : https://github.com/sacha-portal/atelier-pipeline<sacha-portal>/<atelier-pipeline>
+**Dépôt** : https://github.com/sacha-portal/atelier-pipeline
 
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
