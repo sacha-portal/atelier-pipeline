@@ -48,6 +48,9 @@ Les ressources sont créées par `infra/init/init-aws.sh` (rôle Plateforme), qu
 | `filename` | S | API puis Worker | nom du fichier (dernière partie de la clé S3) |
 | `submitted_at` | S | API | date du dépôt, ISO 8601 UTC |
 | `processed_at` | S | Worker | date du traitement, ISO 8601 UTC |
+| `lines` | N | Worker | nombre de lignes (`str.splitlines`) — si `DONE` |
+| `words` | N | Worker | nombre de mots (`str.split`) — si `DONE` |
+| `bytes` | N | Worker | taille en octets — si `DONE` |
 | `sha256` | S | Worker | empreinte SHA-256 hexadécimale du fichier — si `DONE` |
 | `error` | S | Worker | message d'erreur — si `FAILED` (contient « introuvable » si le fichier S3 est absent) |
 
