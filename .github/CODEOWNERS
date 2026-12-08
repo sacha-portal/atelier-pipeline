@@ -14,10 +14,10 @@
 /stack.yml               @LOGIN_INFRA
 
 # Rôle 4 — CI & Ops
-/.github/workflows/      @LOGIN_OPS
-/observability/          @LOGIN_OPS
+/.github/workflows/      @sacha-portal
+/observability/          @sacha-portal
 
 # Fichiers communs : toute l'équipe
-/docs/                   @Eennooo @LOGIN_WORKER @LOGIN_INFRA @LOGIN_OPS
-/tests/                  @Eennooo @LOGIN_WORKER @LOGIN_INFRA @LOGIN_OPS
-/RENDU.md                @Eennooo @LOGIN_WORKER @LOGIN_INFRA @LOGIN_OPS
+/docs/                   @Eennooo @LOGIN_WORKER @LOGIN_INFRA @sacha-portal
+/tests/                  @Eennooo @LOGIN_WORKER @LOGIN_INFRA @sacha-portal
+/RENDU.md                @Eennooo @LOGIN_WORKER @LOGIN_INFRA @sacha-portal
