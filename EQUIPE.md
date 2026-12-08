@@ -7,9 +7,10 @@
 | Login GitHub | Rôle(s) | Prénom Nom |
 |---|---|---|
 | @Eennooo | API | Iritz Enora |
-| @LOGIN_WORKER | Worker | <nom prénom> |
-| @LOGIN_INFRA | Plateforme | <nom prénom> |
+| @Niilyx | Worker | Nait Meddour Idir |
+| @Godfingers21 | Plateforme | Terrien Félix |
 | @sacha-portal | CI & Ops | Portal Sacha |
+
 
 <!--
 Règles :
